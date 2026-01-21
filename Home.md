@@ -6,13 +6,9 @@ With a clean interface, gentle cues, and thoughtfully timed focus sessions, Focu
 
 Because productivity isn’t about doing more—it’s about focusing better.
 
+<img width="1507" height="752" alt="Group 1 (12)" src="https://github.com/user-attachments/assets/1d7c7d3a-3e3f-436d-91c6-3391f4da9891" />
 
-<img width="540" height="391" alt="Screenshot 2026-01-20 at 18 27 23" src="https://github.com/user-attachments/assets/4238407e-b62e-4aaa-8f23-ba386222cfb8" />
-
-
-
-
-<img width="363" height="748" alt="Screenshot 2026-01-20 at 15 51 12" src="https://github.com/user-attachments/assets/7cb1c672-ee4a-44ae-a2f7-eb44044de9bf" />
+![alt](url)
 
 
 
