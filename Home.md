@@ -5,10 +5,9 @@ Time-Keeper is a minimalist timer app designed to help you enter deep focus quic
 With a clean interface, gentle cues, and thoughtfully timed focus sessions, Focus helps you reduce context switching, manage mental energy, and build a consistent productivity rhythm. Whether you’re working, studying, or planning, Focus is designed to support clarity, not overwhelm.
 
 Because productivity isn’t about doing more—it’s about focusing better.
+<img width="1507" height="752" alt="Group 1 (12)" src="https://github.com/user-attachments/assets/c3948b02-260f-4309-bc5b-cb3fa8b7ca80" />
 
-<img width="1507" height="752" alt="Group 1 (12)" src="https://github.com/user-attachments/assets/1d7c7d3a-3e3f-436d-91c6-3391f4da9891" />
 
-![alt](url)
 
 
 
